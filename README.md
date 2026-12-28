@@ -1,6 +1,6 @@
 # Hi, I'm Arshadul Hossain 👋
 
-**Web Developer · [PixelRank Digital](https://pixelrankdigital.com/)**: Shopify, SEO and AI search (GEO)
+**Founder · [PixelRank Digital](https://pixelrankdigital.com/)**: Shopify, SEO and AI search (GEO)
 
 We design and build fast Shopify stores for consumer and wholesale brands, then help customers find them on Google, ChatGPT, Gemini and Perplexity.
 
